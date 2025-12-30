@@ -1,0 +1,36 @@
+
+
+
+<div class="signup-form" [ngClass]="{ 'slide-out': isClosing }">
+
+  <button class="close-btn" (click)="closeForm()">
+    <i class="fas fa-times"></i>
+  </button>
+
+
+
+  <h3>salut. <b>{{ prenom }}</b> <br>Creer mon compte</h3>
+  <form >
+    <div class="contform">
+    <input type="text"  placeholder="Votre Nom" />
+    <input type="text" placeholder="Votre Prenom"  name="prenom" [(ngModel)]="prenom"/>
+      <input type="email" placeholder="Email" />
+    <input type="password" placeholder="Password" id="mdpc" name="password"/>
+        <i class="fas fa-eye-slash" id="lockfa"  (click)="viewpass()"></i>
+
+    <input type="number" placeholder="votre numero" />
+      <input type="text" placeholder="localisation" />
+    <input type="text" placeholder="Sexe" />
+  <select name="categorie"  id="categorie">
+    <option value="Producteur">P. Producteur </option>
+    <option value="Transporteur">Transporteur </option>
+    <option value="Acheteur">Acheteur </option>
+  </select>
+    <label>
+      <input type="checkbox" /> garder ma session ouverte
+    </label>
+    <button class="btn-submit">S'inscrire</button>
+    </div>
+  </form>
+  
+</div>

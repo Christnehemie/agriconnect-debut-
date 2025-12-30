@@ -1,0 +1,20 @@
+
+<div class="container"  [@slideInFromLeft]>
+    <div class="imghaut"></div>
+  <div class="card welcome-card">
+
+    <div class="plant-img"></div>
+    <h2>BIENVENUE</h2>
+    <button (click)="showForm = true" class="btn-signup">S'inscrire  </button>
+    <button (click)="showFormc = true" class="btn-connect">Se connecter   </button>
+   <div class="conti"> <i id="i" class="fab fa-google"></i>
+    <i id="i" class="fab fa-facebook"> </i> <i id="i" class="fab fa-instagram"></i>  </div>  
+  </div>
+    <div class="imgbas"></div>
+<app-formsignup
+  *ngIf="showForm"
+  class="form-slide"
+  (close)="onCloseForm()"
+></app-formsignup>
+  <app-formconnect *ngIf="showFormc" class="form-slidec" ></app-formconnect>
+</div>

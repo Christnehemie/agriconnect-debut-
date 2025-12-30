@@ -1,0 +1,79 @@
+.connect-form {
+  background: white;
+  border-radius: 40px 40px 0 0;
+  padding: 30px;
+  box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.2);
+ opacity: 0;
+  width: 100%;
+}
+@media only screen and (max-width : 600px) and (max-width:1024px){
+.connect-form{
+opacity: 1;
+}
+#inpute, #mdpc {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  background-color:rgba(0, 255, 0, 0.253);
+  border-radius: 30px;
+  border: 1px solid #ccc;
+}
+
+#inpute:focus, #mdpc:focus{
+outline: 2px solid green;
+}
+
+ #lockfa{
+     margin-left: -13%;
+     color: green;
+     position: absolute;
+     margin-top: 5%;
+    font-size: 1.5em;
+}
+
+.btn-submit {
+  width: 100%;
+  padding: 10px;
+  background: #2ecc71;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+/* ✅ Style du bouton de fermeture */
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #999;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.close-btn:hover {
+  transform: scale(1.4);
+  transform: rotate(10deg);
+}
+
+
+/* ✅ Animation de sortie */
+.slide-out {
+  animation: slideOut 0.3s ease-in forwards;
+}
+
+@keyframes slideOut {
+  from {
+    transform: translateY(0%);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+}
+}

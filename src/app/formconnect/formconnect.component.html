@@ -1,0 +1,25 @@
+  <div class="connect-form" [ngClass]="{ 'slide-out': isClosing }">
+
+  <button class="close-btn" (click)="closeForm()">
+    <i class="fas fa-times"></i>
+  </button>
+
+
+
+  <h3>salut.  <br>Me connecter</h3>
+  <form>
+    <input id="inpute" type="email" placeholder="Email"/>
+    <input type="password" placeholder="Password" id="mdpc" name="mdpc"/>
+    
+        <i class="fas fa-eye-slash" id="lockfa"  (click)="viewpass()"></i>
+
+    <label>
+      <input type="checkbox" /> Garder ma session ouverte
+    </label>
+    <button class="btn-submit">Connection</button>
+  </form>
+</div>
+
+
+<!-- ngModelChange : permeyt que a tout changemnt dans le input cela se fait directement n vue -->
+ <!-- le \$event ici est la valeur que prendra le input e consideration-->

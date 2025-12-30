@@ -1,0 +1,141 @@
+
+.container {
+  position: relative;
+  height: 100vh;
+  background: rgb(240, 245, 220);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  opacity: 0;
+  overflow: hidden;
+     font-family: 'arial New', Courier, monospace;
+
+
+}
+@media only screen and (max-width : 600px) and (max-width:1024px){
+.container{
+opacity: 1;
+}
+:host {
+  display: block;
+  animation: slideFromLeft 0.6s ease-out;
+}
+
+@keyframes slideFromLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+
+.welcome-card {
+  background: rgb(240, 245, 220);
+  padding: 30px;
+  /* border-radius: 20px; */
+  text-align: center;
+  color: GREEN;
+font-weight: bolder;
+  border: none;
+  position: relative;
+  margin-top: -40%;
+  z-index: 1;
+  width:90%;
+}
+
+.plant-img {
+  background: url('../loadingpage1/images/loagri.png') no-repeat center;
+  background-size: contain;
+  height: 200px;
+}
+     
+    #i{
+        font-size: 1.7em;
+border: 2px solid green;
+padding: .2em;
+border-radius: 50%;
+background-color: green;
+margin: .4em;
+width: 1.5em;
+margin-top: 1em;
+color: rgb(240, 245, 220);
+    }
+.btn-signup{
+  background: white;
+  color: #2ecc71;
+  padding: 10px;
+  margin-top: 10px;
+  width: 100%;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  border: 2px solid green;
+    background-color: rgba(255, 0, 0, 0);
+    color: green;
+}
+
+.btn-connect{
+  /* color: white; */
+  padding: 10px;
+  background-color: green;
+  margin-top: 10px;
+  width: 100%;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  border: 2px solid green;
+    /* background-color: rgba(255, 0, 0, 0); */
+    color: rgb(240, 245, 220);
+}
+.imghaut   {
+    background: url(../loadingpage1/images/haut.png) no-repeat center;
+      background-size: cover;
+      width:108%;
+  height:70%;
+  margin-top: -40%;
+}
+
+.imgbas   {
+    background: url(../loadingpage1/images/bas.png) no-repeat center;
+      background-size: cover;
+      width:108%;
+  height:70%;
+    margin-bottom:-50%;
+
+  /* margin-top: 20%; */
+}
+.form-slide {
+  animation: slideUp 0.5s ease-out forwards;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  z-index: 2;
+}
+
+.form-slidec {
+  animation: slideUp 0.5s ease-out forwards;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  z-index: 2;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0%);
+    opacity: 1;
+  }
+}
+}
+
+
+/* autrea */
